@@ -1,0 +1,7 @@
+{
+	"uuid": "amz-panel@rafaelnery",
+	"name": "AMZ Panel",
+	"description": "My Amazing Panel extension",
+	"shell-version": ["46", "45", "44", "43"],
+	"url": "https://github.com/rafaelnery/gnome-amazing-panel"
+}
